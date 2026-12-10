@@ -37,5 +37,4 @@ workspace:
   extraPackages:
     # Path dep for the order-theory law suite (closure laws for saturate,
     # the NAF detector). Pin to a registry range once order-theory publishes.
-    order-theory:
-      path: ../purescript-order-theory
+    order-theory: "0.1.0"

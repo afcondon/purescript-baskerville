@@ -732,9 +732,7 @@
       }
     },
     "extra_packages": {
-      "order-theory": {
-        "path": "../purescript-order-theory"
-      }
+      "order-theory": "0.1.0"
     }
   },
   "packages": {
@@ -1234,8 +1232,9 @@
       ]
     },
     "order-theory": {
-      "type": "local",
-      "path": "../purescript-order-theory",
+      "type": "registry",
+      "version": "0.1.0",
+      "integrity": "sha256-NfblMcVmSWtO7KQAPZ2D7Ijz5efLSTP5C/5rNLyGEZ8=",
       "dependencies": [
         "foldable-traversable",
         "maybe",
