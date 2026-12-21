@@ -33,8 +33,5 @@ package:
       - order-theory
 workspace:
   packageSet:
-    registry: 77.13.1
-  extraPackages:
-    # Path dep for the order-theory law suite (closure laws for saturate,
-    # the NAF detector). Pin to a registry range once order-theory publishes.
-    order-theory: "0.1.0"
+    registry: 87.4.0
+  extraPackages: {}
